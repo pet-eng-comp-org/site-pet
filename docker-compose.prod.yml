@@ -16,8 +16,8 @@ x-logging: &logging
 services:
   back-end:
     container_name: site-pet_back-end
-    # ghcr.io/pet-eng-comp-org/site-pet/back-end:sha-28def00
-    image: ghcr.io/pet-eng-comp-org/site-pet/back-end@sha256:fe955259edab7177a4c75af6b38883e632713e38ff409778aeb6c2d4fb33adcf
+    # ghcr.io/pet-eng-comp-org/site-pet/back-end:sha-55f0dbe
+    image: ghcr.io/pet-eng-comp-org/site-pet/back-end@sha256:a43dd08a586f4f366e909d3ae4269b7ac7fc1900bb8a2b6714a8ffaecd91b6bf
     logging: *logging
     restart: always
     environment:
