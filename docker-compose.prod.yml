@@ -55,8 +55,8 @@ services:
 
   front-end:
     container_name: site-pet_front-end
-    # ghcr.io/pet-eng-comp-org/site-pet/front-end:sha-28def00
-    image: ghcr.io/pet-eng-comp-org/site-pet/front-end@sha256:9b1edd3bbde4993d53e79079a68c0a375d498319461b244b0d9de18509e6f422
+    # ghcr.io/pet-eng-comp-org/site-pet/front-end:sha-8290f2b
+    image: ghcr.io/pet-eng-comp-org/site-pet/front-end@sha256:9acb120e0cd7510cd6fab6a7d69b3e0c9b73325e191b1857bf7210ca52a4f817
     logging: *logging
     restart: always
     stdin_open: true
