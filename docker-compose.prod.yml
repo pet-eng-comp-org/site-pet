@@ -16,8 +16,8 @@ x-logging: &logging
 services:
   back-end:
     container_name: site-pet_back-end
-    # ghcr.io/pet-eng-comp-org/site-pet/back-end:sha-1589a11
-    image: ghcr.io/pet-eng-comp-org/site-pet/back-end@sha256:f92de47e763f4591bb1cbdb1ad1115de384a65bb3a8fc60a3c01cf764f338601
+    # ghcr.io/pet-eng-comp-org/site-pet/back-end:sha-35f759d
+    image: ghcr.io/pet-eng-comp-org/site-pet/back-end@sha256:08683dc5946dc9f83cf6c4bf9f920a36bceb5f3432fe950352ddd4e35e6ac692
     logging: *logging
     restart: always
     environment:
@@ -55,8 +55,8 @@ services:
 
   front-end:
     container_name: site-pet_front-end
-    # ghcr.io/pet-eng-comp-org/site-pet/front-end:sha-6fe4686
-    image: ghcr.io/pet-eng-comp-org/site-pet/front-end@sha256:4453aef70fb3d50068a2da176fb59fed28b9114835a53bb7755bf478e2e75c1b
+    # ghcr.io/pet-eng-comp-org/site-pet/front-end:sha-35f759d
+    image: ghcr.io/pet-eng-comp-org/site-pet/front-end@sha256:a8c98627b0db8dad7ef6214d39b784ccfdd69251a1bd8cbb2a49b35de658d6b0
     logging: *logging
     restart: always
     stdin_open: true
